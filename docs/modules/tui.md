@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/tui` |
-| Version | `v0.21.3` |
+| Version | `v0.21.4` |
 | GitHub | [looprig/tui](https://github.com/looprig/tui) |
 
 ## Description

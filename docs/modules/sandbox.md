@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/sandbox` |
-| Version | `v0.9.4` |
+| Version | `v0.9.5` |
 | GitHub | [looprig/sandbox](https://github.com/looprig/sandbox) |
 
 ## Description

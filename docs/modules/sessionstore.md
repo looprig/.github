@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/sessionstore` |
-| Version | `v0.15.1` |
+| Version | `v0.15.3` |
 | GitHub | [looprig/sessionstore](https://github.com/looprig/sessionstore) |
 
 ## Description

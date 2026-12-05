@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/mcp` |
-| Version | `v0.7.4` |
+| Version | `v0.7.5` |
 | GitHub | [looprig/mcp](https://github.com/looprig/mcp) |
 
 ## Description

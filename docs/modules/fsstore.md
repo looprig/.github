@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/fsstore` |
-| Version | `v0.6.2` |
+| Version | `v0.6.4` |
 | GitHub | [looprig/fsstore](https://github.com/looprig/fsstore) |
 
 ## Description

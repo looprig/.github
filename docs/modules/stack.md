@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/stack` |
-| Version | `v0.1.2` |
+| Version | `v0.1.3` |
 | GitHub | [looprig/stack](https://github.com/looprig/stack) |
 
 ## Description

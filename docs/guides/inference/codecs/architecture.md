@@ -73,9 +73,9 @@ sequenceDiagram
 
 ## Source and proof
 
-- [`codec/contracts.go`](https://github.com/looprig/inference/blob/v0.15.2/codec/contracts.go)
-- [`transport/client.go`](https://github.com/looprig/inference/blob/v0.15.2/transport/client.go)
-- [`stream/stream.go`](https://github.com/looprig/inference/blob/v0.15.2/stream/stream.go)
-- [`stream/chunkstream.go`](https://github.com/looprig/inference/blob/v0.15.2/stream/chunkstream.go)
+- [`codec/contracts.go`](https://github.com/looprig/inference/blob/v0.15.3/codec/contracts.go)
+- [`transport/client.go`](https://github.com/looprig/inference/blob/v0.15.3/transport/client.go)
+- [`stream/stream.go`](https://github.com/looprig/inference/blob/v0.15.3/stream/stream.go)
+- [`stream/chunkstream.go`](https://github.com/looprig/inference/blob/v0.15.3/stream/chunkstream.go)
 
 Run `go test ./codec/... ./stream/... ./transport/...`.

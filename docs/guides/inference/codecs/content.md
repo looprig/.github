@@ -58,9 +58,9 @@ at all, while audio yields `UnsupportedAudioError`, a refusal
 
 ## Source and proof
 
-- [`core/content/block.go`](https://github.com/looprig/core/blob/v0.13.2/content/block.go)
-- [`openaiapi/encode.go`](https://github.com/looprig/inference/blob/v0.15.2/codec/openaiapi/encode.go)
-- [`anthropicapi/encode.go`](https://github.com/looprig/inference/blob/v0.15.2/codec/anthropicapi/encode.go)
-- [`bedrockconverse/encode.go`](https://github.com/looprig/inference/blob/v0.15.2/codec/bedrockconverse/encode.go)
+- [`core/content/block.go`](https://github.com/looprig/core/blob/v0.13.4/content/block.go)
+- [`openaiapi/encode.go`](https://github.com/looprig/inference/blob/v0.15.3/codec/openaiapi/encode.go)
+- [`anthropicapi/encode.go`](https://github.com/looprig/inference/blob/v0.15.3/codec/anthropicapi/encode.go)
+- [`bedrockconverse/encode.go`](https://github.com/looprig/inference/blob/v0.15.3/codec/bedrockconverse/encode.go)
 
 Run `go test ./codec/...`.

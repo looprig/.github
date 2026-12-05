@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/eval` |
-| Version | `v0.2.4` |
+| Version | `v0.2.5` |
 | GitHub | [looprig/eval](https://github.com/looprig/eval) |
 
 ## Description

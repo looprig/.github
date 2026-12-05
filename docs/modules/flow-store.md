@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/flow/store` |
-| Version | `store/v0.1.5` |
+| Version | `store/v0.1.6` |
 | GitHub | [looprig/flow](https://github.com/looprig/flow) |
 
 ## Description

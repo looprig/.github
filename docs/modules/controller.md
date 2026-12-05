@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/controller` |
-| Version | `v0.2.4` |
+| Version | `v0.2.5` |
 | GitHub | [looprig/controller](https://github.com/looprig/controller) |
 
 ## Description

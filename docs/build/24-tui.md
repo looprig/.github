@@ -17,7 +17,7 @@ proofs:
 
 # Terminal session interfaces
 
-This stage pins [tui module v0.21.2](https://github.com/looprig/tui/tree/v0.21.2) supplies presentation, a session adapter, restore decisions, runtime plumbing, completion widgets, and styles. It does not make a second durable store. The session owns event history and shutdown; the adapter owns its live subscription, replay dependencies, and gate index.
+This stage pins [tui module v0.21.2](https://github.com/looprig/tui/tree/v0.21.4) supplies presentation, a session adapter, restore decisions, runtime plumbing, completion widgets, and styles. It does not make a second durable store. The session owns event history and shutdown; the adapter owns its live subscription, replay dependencies, and gate index.
 
 ## Screen and projection {#screen-and-projection}
 
@@ -39,6 +39,6 @@ The component package provides bounded completion widgets (`InputBox`, file/sess
 
 ## Runnable proof {#runnable-proof}
 
-The reviewed TUI fixture prints the session-adapter state, image capability, one event, and one shutdown. The reviewed source links for [sessionadapter](https://github.com/looprig/tui/tree/v0.21.3/sessionadapter), [restore](https://github.com/looprig/tui/tree/v0.21.3/restore), and [runtime](https://github.com/looprig/tui/tree/v0.21.3/runtime) are pinned to the v0.21.2 release.
+The reviewed TUI fixture prints the session-adapter state, image capability, one event, and one shutdown. The reviewed source links for [sessionadapter](https://github.com/looprig/tui/tree/v0.21.4/sessionadapter), [restore](https://github.com/looprig/tui/tree/v0.21.4/restore), and [runtime](https://github.com/looprig/tui/tree/v0.21.4/runtime) are pinned to the v0.21.2 release.
 
 Example source: [`stage-21-tui`](https://github.com/looprig/.github/blob/main/examples/go/progressive/stage21_tui/main.go).

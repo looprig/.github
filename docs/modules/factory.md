@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/factory` |
-| Version | `v0.16.1` |
+| Version | `v0.16.2` |
 | GitHub | [looprig/factory](https://github.com/looprig/factory) |
 
 ## Description

@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/credentials` |
-| Version | `v0.3.1` |
+| Version | `v0.3.2` |
 | GitHub | [looprig/credentials](https://github.com/looprig/credentials) |
 
 ## Description

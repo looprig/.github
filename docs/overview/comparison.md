@@ -30,7 +30,7 @@ Every competitor statement below was checked against that project's official doc
 
 ## What Looprig is
 
-Looprig is a set of Apache-2.0 Go modules targeting Go 1.26.9, plus two npm browser packages, `@looprig/client` and `@looprig/react` (0.3.0). It is a library, not a hosted service: there is no Looprig account or hosted API, and model calls go from your process to the provider you configure. Every module is pre-1.0 (`v0.x`), so minor releases can still change APIs.
+Looprig is a set of Apache-2.0 Go modules targeting Go 1.26.11, plus two npm browser packages, `@looprig/client` and `@looprig/react` (0.3.0). It is a library, not a hosted service: there is no Looprig account or hosted API, and model calls go from your process to the provider you configure. Every module is pre-1.0 (`v0.x`), so minor releases can still change APIs.
 
 The modules most relevant to this comparison are:
 

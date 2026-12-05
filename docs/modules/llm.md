@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/llm` |
-| Version | `v0.16.1` |
+| Version | `v0.16.2` |
 | GitHub | [looprig/llm](https://github.com/looprig/llm) |
 
 ## Description

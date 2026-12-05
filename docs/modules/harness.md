@@ -21,7 +21,7 @@ proofs:
 | Field | Value |
 | --- | --- |
 | Repository | `github.com/looprig/harness` |
-| Version | `v0.45.2` |
+| Version | `v0.45.3` |
 | GitHub | [looprig/harness](https://github.com/looprig/harness) |
 
 ## Description
